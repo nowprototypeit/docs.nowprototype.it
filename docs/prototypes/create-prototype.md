@@ -15,7 +15,7 @@ You don’t need to download Now Prototype It manually. Instead, you run a singl
 
 ## Create a new prototype
 
-To create a blank protoype using the default settings, open the command line and run the following command (replace `prototype-name` with a name):
+To create a blank prototype using the default settings, open the command line and run the following command (replace `prototype-name` with a name):
 
 ```
 npx nowprototypeit create prototype-name
