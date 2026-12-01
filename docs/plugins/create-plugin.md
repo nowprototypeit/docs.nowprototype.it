@@ -2,6 +2,8 @@
 
 This guide describes how to create a new plugin. It includes how to create a plugin `config.json` file, and how to validate it before you publish it.
 
+> 🚧 **Note**: This page is under construction. If you need support, please get in touch and we'll help you get started.
+
 ## Example plugins
 
 For an example of how plugin config files are constructed, take a look at the `now-prototype-it.config.json` files in the following NPM packages:
